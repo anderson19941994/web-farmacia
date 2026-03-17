@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Farmacia Garcia</title>
+    <!-- Iconos y Fuentes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- HOJAS DE ESTILO -->
+    <link rel="stylesheet" href="css/style.css"> 
+    <link rel="stylesheet" href="css/contacto.css">
+</head>
+<body>
+
+    <!-- HEADER GLOBAL -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo"><i class="fas fa-plus-square"></i> Farmacia <span>Garcia</span></a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="medicamentos.html" class="nav-link">Medicamentos</a></li>
+                <li><a href="cuidado.html" class="nav-link">Cuidado Personal</a></li>
+                <li><a href="contacto.html" class="nav-link active">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="contact-header">
+            <h1>Estamos para <span class="highlight">Ayudarte</span></h1>
+            <p>En Farmacia Garcia valoramos tu salud. Comunícate con nosotros para consultas o pedidos.</p>
+        </section>
+
+        <section class="contact-grid">
+            <!-- Formulario -->
+            <div class="contact-form-container">
+                <form class="contact-form">
+                    <div class="input-group">
+                        <label>Nombre Completo</label>
+                        <input type="text" placeholder="Ej. Juan Pérez" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Correo Electrónico</label>
+                        <input type="email" placeholder="juan@correo.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Mensaje</label>
+                        <textarea rows="5" placeholder="Escribe tu consulta aquí..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-send">Enviar Mensaje</button>
+                </form>
+            </div>
+
+            <!-- Información y Mapa -->
+            <div class="contact-details">
+                <div class="detail-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h4>Llámanos</h4>
+                        <p>+51 900 000 000</p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Escríbenos</h4>
+                        <p>contacto@farmaciagarcia.com</p>
+                    </div>
+                </div>
+                <div class="map-placeholder">
+                    <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=600" alt="Mapa Ubicación">
+                    <div class="map-overlay">
+                        <span>Visítanos en nuestra sede principal</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER GLOBAL -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <a href="index.html" class="logo"><i class="fas fa-plus-square"></i> Farmacia <span>Garcia</span></a>
+                <p>Tu farmacia de confianza con atención profesional y envíos a todo el país.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Enlaces</h3>
+                <ul>
+                    <li><a href="medicamentos.html">Medicamentos</a></li>
+                    <li><a href="cuidado.html">Cuidado Personal</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Atención</h3>
+                <p><i class="fas fa-clock"></i> Lun - Sáb: 8:00 AM - 10:00 PM</p>
+                <p><i class="fas fa-phone-alt"></i> +51 900 000 000</p>
+                <p><i class="fas fa-map-marker-alt"></i> Av. Salud 123, Lima</p>
+            </div>
+            <div class="footer-payments">
+                <h3>Pagos Seguros</h3>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Farmacia Garcia - Desarrollado por Anderson Studio</p>
+        </div>
+    </footer>
+
+</body>
+</html>

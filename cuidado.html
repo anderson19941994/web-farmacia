@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuidado Personal | Farmacia Garcia</title>
+    <!-- Iconos y Fuentes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- HOJAS DE ESTILO -->
+    <link rel="stylesheet" href="css/style.css"> 
+    <link rel="stylesheet" href="css/cuidado.css">
+</head>
+<body>
+
+    <!-- HEADER GLOBAL -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo"><i class="fas fa-plus-square"></i> Farmacia <span>Garcia</span></a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="medicamentos.html" class="nav-link">Medicamentos</a></li>
+                <li><a href="cuidado.html" class="nav-link active">Cuidado Personal</a></li>
+                <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Banner de Sección -->
+        <section class="cuidado-banner">
+            <div class="container">
+                <h1>Bienestar y <span class="highlight">Belleza</span></h1>
+                <p>En Farmacia Garcia tenemos lo mejor para tu piel y tu familia.</p>
+            </div>
+        </section>
+
+        <!-- Filtros de Categoría -->
+        <section class="container filter-tabs">
+            <button class="tab-btn active">Todo</button>
+            <button class="tab-btn">Dermocosmética</button>
+            <button class="tab-btn">Cuidado Capilar</button>
+            <button class="tab-btn">Bebés</button>
+        </section>
+
+        <!-- Grid de Productos -->
+        <section class="container products-grid">
+            <!-- Producto 1 -->
+            <div class="care-card">
+                <div class="sale-tag">Oferta</div>
+                <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=400" alt="Bloqueador">
+                <div class="care-info">
+                    <h3>Protector Solar FPS 50+</h3>
+                    <p>La Roche-Posay</p>
+                    <div class="price-box">
+                        <span class="old-price">S/ 89.00</span>
+                        <span class="new-price">S/ 75.00</span>
+                    </div>
+                    <button class="btn-buy">Agregar al carrito</button>
+                </div>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="care-card">
+                <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?q=80&w=400" alt="Shampoo">
+                <div class="care-info">
+                    <h3>Shampoo Reparación</h3>
+                    <p>Vichy Laboratoires</p>
+                    <div class="price-box">
+                        <span class="new-price">S/ 62.50</span>
+                    </div>
+                    <button class="btn-buy">Agregar al carrito</button>
+                </div>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="care-card">
+                <img src="https://images.unsplash.com/photo-1555633514-abcee6ad93e1?q=80&w=400" alt="Crema">
+                <div class="care-info">
+                    <h3>Crema Hidratante CeraVe</h3>
+                    <p>CeraVe</p>
+                    <div class="price-box">
+                        <span class="new-price">S/ 54.00</span>
+                    </div>
+                    <button class="btn-buy">Agregar al carrito</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER GLOBAL -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <a href="index.html" class="logo"><i class="fas fa-plus-square"></i> Farmacia <span>Garcia</span></a>
+                <p>Tu farmacia de confianza con atención profesional y envíos a todo el país.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Enlaces</h3>
+                <ul>
+                    <li><a href="medicamentos.html">Medicamentos</a></li>
+                    <li><a href="cuidado.html">Cuidado Personal</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Atención</h3>
+                <p><i class="fas fa-clock"></i> Lun - Sáb: 8:00 AM - 10:00 PM</p>
+                <p><i class="fas fa-phone-alt"></i> +51 900 000 000</p>
+                <p><i class="fas fa-map-marker-alt"></i> Av. Salud 123, Lima</p>
+            </div>
+            <div class="footer-payments">
+                <h3>Pagos Seguros</h3>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Farmacia Garcia - Desarrollado por Anderson Studio</p>
+        </div>
+    </footer>
+
+</body>
+</html>
